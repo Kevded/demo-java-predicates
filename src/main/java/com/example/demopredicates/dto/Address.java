@@ -9,7 +9,17 @@ import lombok.Setter;
 @Builder
 @Getter
 @Setter
+/**
+ * Represents a street address.
+ */
 public class Address {
+    /**
+     * The street code of the address.
+     */
     private String streetCode;
+
+    /**
+     * The street name of the address.
+     */
     private String street;
 }
